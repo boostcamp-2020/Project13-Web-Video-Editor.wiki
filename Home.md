@@ -1,7 +1,7 @@
-# Project13. Web-Video-Editor
-동영상 편집, 이제 브라우저만 여세요!
-## 프로젝트
-
+# 🌊 WAVE
+### Web Application for Video Editing  
+> 동영상 편집, 이제 브라우저만 여세요!  
+<br/> 
 
 ## ⚔🩸 **영블러드갱스터즈(영블갱)** `ㅇㅂㄱ` 🩸⚔
 
