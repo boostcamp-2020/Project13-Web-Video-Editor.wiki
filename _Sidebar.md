@@ -28,4 +28,4 @@
 ---
 
 ### 🤯 Tech 
-- [링크모음]()
+- [링크모음](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%EB%A7%81%ED%81%AC%EB%AA%A8%EC%9D%8C)
