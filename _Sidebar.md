@@ -5,8 +5,8 @@
 - [🎬 Demo scenario](https://github.com/boostcamp-2020/IssueTracker-35/wiki/Demo)
 ---
 ### ⚖ Rules
-- [그라운드 룰](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [🖥 개발 수칙](https://github.com/boostcamp-2020/IssueTracker-35/wiki/%EA%B0%9C%EB%B0%9C-%EC%88%98%EC%B9%99)
+- [📌 그라운드 룰](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [🖥 컨벤션](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 ---
 ### 🖊 Records 
 <details>
