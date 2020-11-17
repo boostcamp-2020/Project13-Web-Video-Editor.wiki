@@ -11,6 +11,7 @@
 ### 🖊 Records 
 <details>
     <summary> ☕️ 일일 회고 & 데일리 스크럼 </summary>
+
 - [1주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/1%EC%A3%BC%EC%B0%A8)
 
 </details>
