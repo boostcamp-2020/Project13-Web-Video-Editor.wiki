@@ -1,6 +1,6 @@
 ## [⛺ Base Camp](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki)
 ### 📁 Documents
-- [📈 Product backlog]()
+- [📈 Product backlog](https://www.notion.so/BACKLOG-4fe946885c8b411bb6cbd4f43a8f3cc2)
 - [📃 API]()
 - [🎬 Demo scenario]()
 - [🌄 화면 명세서](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%99%94%EB%A9%B4-%EB%AA%85%EC%84%B8%EC%84%9C)
