@@ -1,3 +1,4 @@
+[이 링크](https://web.dev/webcodecs/?utm_source=email&utm_medium=webdev_news)를 번역한 문서입니다.
 # Chrome Web Codecs
 
 ### 비디오 처리 workflow
