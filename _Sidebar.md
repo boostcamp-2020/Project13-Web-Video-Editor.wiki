@@ -18,6 +18,7 @@
 </details>
 <details>
     <summary> 🗓 주간 회고 </summary>
+
 - [1주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 </details>
