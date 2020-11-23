@@ -14,6 +14,8 @@
     <summary> ☕️ 일일 회고 & 데일리 스크럼 </summary>
 
 - [1주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+ 
 
 </details>
 <details>
