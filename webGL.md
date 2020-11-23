@@ -26,7 +26,7 @@
 
 자 이제부터 webglController를 파해쳐 보는 시간을 가지겠습니다.
 
-```typescript=
+```typescript
 import { mat4 } from 'gl-matrix';
 
 import vertexShaderSource from './vertexShaderSource';
@@ -37,7 +37,7 @@ import fragmentShaderSource from './fragmentShaderSource';
 gl-matrix 모듈에서 4x4 행렬을 import 합니다. `npm install gl-matrix`
 미리 작성해 두었던 vertexShaderSource와 fragmentShaderSource를 import 합니다.
 
-```typescript=
+```typescript
 interface Buffers {
   position: WebGLBuffer,
   textureCoord: WebGLBuffer,
@@ -61,7 +61,7 @@ interface ProgramInfo {
 
 사용자 정의 타입을 선언합니다.
 
-```javascript=
+```javascript
 class webglControler {
   copyVideo: Boolean; // 비디오가 로딩 된 후에 cavnas에 drawImage를 하기 위함
   positions: Array<number>; // vertex들의 좌표(x, y)를 나타냄
@@ -82,7 +82,7 @@ class webglControler {
 
 `webglController.ts` 의 main()
 
-```javascript=
+```javascript
  main = () => {
     const video = document.createElement('video');
 
@@ -110,7 +110,7 @@ glInit()은 canvas,shaderProgram, buffer, texture를 초기화하고,
 계속해서 frame을 그려주는 역할을 합니다.
 
 `glInit()`의 초기설정 부분
-```javascript=
+```javascript
  // 초기화(canvas,texture,buffer)
  glInit = (video: HTMLVideoElement) => {
     // canvas 초기설정(가로,세로 설정)
@@ -135,7 +135,7 @@ glInit()은 canvas,shaderProgram, buffer, texture를 초기화하고,
 초기화 함수의 자세한 내용은 다음과 같습니다. 
 
 1. canvas 초기화 함수
-```typescript=
+```typescript
   initCanvas = (videoWidth: string, videoHeight: string) => {
     const canvas = document.getElementById('glcanvas');
     canvas.setAttribute('width', videoWidth); // video의 해상도를 맞춥니다.
@@ -150,7 +150,7 @@ glInit()은 canvas,shaderProgram, buffer, texture를 초기화하고,
 canvas를 초기화하여 context를 리턴합니다.
 2. buffer 초기화 함수
 
- ```javascript=
+ ```javascript
   initBuffers = () => {
     const positionBuffer = this.gl.createBuffer();
     
@@ -181,7 +181,7 @@ canvas를 초기화하여 context를 리턴합니다.
   
 ```
 3. texture초기화 함수
-```typescript=
+```typescript
   initTexture = () => {
     const texture = this.gl.createTexture();
 
@@ -210,7 +210,7 @@ canvas를 초기화하여 context를 리턴합니다.
 텍스쳐를 생성하고 설정하여 반환합니다
 
 4. shader 초기화 함수
-```typescript=
+```typescript
   initShaderProgram = () => {
     const vertexShader = this.loadShader(
       this.gl.VERTEX_SHADER,
@@ -229,7 +229,7 @@ canvas를 초기화하여 context를 리턴합니다.
 ```
 vertexShader Program과 fragmentShader Program를 만들어 반환합니다.
 
-```typescript=
+```typescript
   loadShader = (type: number, source: string) => {
     const shader = this.gl.createShader(type);
 
@@ -244,7 +244,7 @@ shader의 type과 source에 따라 shader를 만들고 반환합니다
 - source : vertexShaderSource | fragmentShaderSource
  
 `glInit()`함수의 render()부분
-```javascript=
+```javascript
     const render = () => {
     // 재생위치가 변하고 있을 때,(비디오가 계속 재생되고 있을 때) updateTexture()해준다.
       if (this.copyVideo) {
@@ -265,7 +265,7 @@ shader의 type과 source에 따라 shader를 만들고 반환합니다
 ```
 `updateTexture()`함수는 texture을 계속해서 바꿔주는 함수입니다. 한 번 살펴보겠습니다.
 
-```javascript=
+```javascript
 
   updateTexture = (texture: WebGLTexture, video: HTMLVideoElement) => {
     const level = 0;
@@ -296,7 +296,7 @@ shader의 type과 source에 따라 shader를 만들고 반환합니다
 
 다음은 `drawScene()`를 살펴보겠습니다.
 
-```javascript=
+```javascript
   drawScene = (programInfo: ProgramInfo, texture: WebGLTexture) => {
   // 작업영역을 지우고 RGBA값이 0,0,0,1이 되도록한다.
     this.gl.clearColor(0.0, 0.0, 0.0, 1.0);
@@ -313,7 +313,7 @@ shader의 type과 source에 따라 shader를 만들고 반환합니다
 
 ![](https://i.imgur.com/yXPgqUb.png)
 
-```javascript=
+```javascript
 // 카메라 0.1떨어진 곳 부터 100까지 보겠다.
     const zNear = 0.1;
     const zFar = 100.0;
@@ -406,7 +406,7 @@ shader의 type과 source에 따라 shader를 만들고 반환합니다
 기존 indices를 통해 그린 object
 - ![](https://i.imgur.com/PkYfsOY.png)
 
-```typescript=
+```typescript
 rotateLeft90Degree = () => {
     this.positions.push(this.positions.shift());
     this.positions.push(this.positions.shift());
