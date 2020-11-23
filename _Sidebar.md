@@ -35,3 +35,4 @@
 ### 🤯 Tech 
 - [링크모음](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%EB%A7%81%ED%81%AC%EB%AA%A8%EC%9D%8C)
 - [Web Codecs 문서 변역](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Web-Codecs)
+- [WebGL](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/webGL)
