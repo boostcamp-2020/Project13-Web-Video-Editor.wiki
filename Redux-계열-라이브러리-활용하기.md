@@ -43,7 +43,7 @@
 - 상태 업데이트를 하는 것이 목적으로, 내부에서 비동기 작업과 같은 side-effect를 발생시켜서는 안 됨
 
 `client/src/store/originalVideo/reducer.ts`
-``` typescript=
+``` typescript
 import {
   FETCH_START,
   SET_VIDEO,
@@ -99,7 +99,7 @@ export default ( // 이것이 reducer
 리듀서를 합치는 작업은 리덕스에 내장되어있는 `combineReducers`라는 함수를 사용
 
 `client/src/store/reducer.ts`
-```typescript=
+```typescript
 import { combineReducers } from 'redux';
 import originalVideo, { OriginalVideoState } from './originalVideo/reducer';
 
@@ -119,7 +119,7 @@ export default combineReducers(reducers);
 
 `client/src/store/index.ts`
 
-``` typescript=
+``` typescript
 import { createStore, applyMiddleware } from 'redux';
 import createSagaMiddleware from 'redux-saga';
 import reducer from './reducer';
@@ -135,7 +135,7 @@ export default store;
 ```
 
 `client/src/App.tsx`
-``` typescript=
+``` typescript
 import React from 'react';
 import { Provider } from 'react-redux';
 
@@ -170,7 +170,7 @@ export default App;
 `reducer.ts`는 위에 reducer 설명하는 곳,
 `sagas.ts`는 아래에 redux-saga 설명하는 곳에 있다.
 - `client/store/originalVideo/actions.ts`
-``` typescript=
+``` typescript
 import {
   SET_VIDEO,
   ...
@@ -215,7 +215,7 @@ export type OriginalVideoAction =
 ```
 
 - `client/store/originalVideo/actionTypes.ts`
-``` typescript=
+``` typescript
 export const SET_VIDEO = 'original/SET_VIDEO'; // 디버깅에 도움
 ...
 export const ERROR = 'original/ERROR';
@@ -229,7 +229,7 @@ selector를 만들고 import해서 사용하면 똑같은 property를 여러 com
 또한, todo App에서 완료된 것만 보고 싶다고 할 때 그 목록을
     `const getCompletedTodos = state => state.todos.filter(todo => todo.completed)`
     로 접근하는 것과 같이 복잡한 로직을 selector로 분리하면 코드의 가독성도 좋아진다.
-``` typescript=
+``` typescript
 import { RootState } from './reducer';
 
 // originalVideo
@@ -254,7 +254,7 @@ export const getURL = (state: RootState) => state.originalVideo.URL;
 ### useSelector
 
 리덕스 스토어의 상태를 조회하는 Hook이다.
-``` typescript=
+``` typescript
 const result: any = useSelector(selector: Function, equalityFn?: Function)
 ```
 - selector
@@ -268,7 +268,7 @@ const result: any = useSelector(selector: Function, equalityFn?: Function)
 
 
 ### useSelector 최적화
-```typescript=
+```typescript
  const getInfo = useSelector((state: RootState) => {
   URL: state.originalVideo.URL
   length: state.originalVideo.length
@@ -278,14 +278,14 @@ const result: any = useSelector(selector: Function, equalityFn?: Function)
 
 이를 최적화하기 위해서는 두 가지 방법이 존재한다.
 1. `useSelector`를 여러 번 사용한다.
-```typescript=
+```typescript
 const URL = useSelector((state: RootState) =>  URL: state.originalVideo.URL);
 const length = useSelector((state: RootState) =>  URL: state.originalVideo.length);
 ```
 
 2. `react-redux`의 `shallowEqual` 함수를 `useSelector`의 두번째 인자로 전달해준다.
 
-```typescript=
+```typescript
 import { useSelector, shallowEqual } from 'react-redux';
   ...
 const getInfo = useSelector((state: RootState) => {
@@ -294,11 +294,11 @@ const getInfo = useSelector((state: RootState) => {
 }, shallowEqual);
 ```
 `useSelector`의 두 번째 파라미터는 `equalityFn`인데, 
-```typescript=
+```typescript
 equalityFn?: (left: any, right: any) => boolean
 ```
 이전 값과 다음 값을 비교하여 `true`가 나오면 re-rendering을 하지 않고, `false`가 나오면 re-rendering을 한다. `shallowEqual`은 `react-redux`에 내장된 함수인데 객체 안의 가장 겉에 있는 값들을 모두 비교해준다. 
-```typescript=
+```typescript
 const obj = {
   a: {
     x: 3,
@@ -319,7 +319,7 @@ const obj = {
 
 리덕스 스토어의 dispatch 를 함수에서 사용 할 수 있게 해주는 Hook이다. (Redux store의 `dispatch` function에 대한 참조를 리턴)
 `Context API`에서의 `useReducer`가 반환하는 `dispatch`와 같은 역할을 한다고 볼 수 있을 것 같다.
-``` typescript=
+``` typescript
 const dispatch = useDispatch()
 
 // ex)
@@ -330,7 +330,7 @@ dispatch({type: LOAD_METADATA, payload: { length }})
 ---
 
 - 사용 예시
-``` typescript=
+``` typescript
 const UploadArea: React.FC = () => {
 
   const name = useSelector(getName);
@@ -353,7 +353,7 @@ const UploadArea: React.FC = () => {
   );
 };
 ```
-```typescript=
+```typescript
 const setVideo = (video: File, URL: string) => ({
   type: SET_VIDEO,
   payload: {
@@ -407,13 +407,13 @@ saga는 애플리케이션에서 사이드 이펙트만을 담당하는 별도�
 미들웨어가 인자로 args를 사용하여 fn 함수를 호출하도록 지시하는 Effect description을 만든다.
 
 `call`은 오브젝트 메소드 호출을 지원한다. 아래와 같이 사용하여 호출된 함수에 `this`컨텍스를 사용할 수 있다.
-```typescript=
+```typescript
 yield call([obj, obj.method], arg1, arg2, ...)
 // 아래와 같이 호출된다고 볼 수 있다.
 obj.method(arg1, arg2 ...)
 ```
 똑같은 기능을 하는 `apply` alias 함수도 있다.
-```typescript=
+```typescript
 yield apply(obj, obj.method, [arg1, arg2, ...])
 ```
 `call`과 `apply`는 `Promise`들을 리턴하는 함수들에 적당하다. 
@@ -423,7 +423,7 @@ yield apply(obj, obj.method, [arg1, arg2, ...])
 call 은 이펙트에 대한 설명을 생성한다. Redux 에서와 마찬가지로, 스토어에 의해 실행될 액션을 설명하는 순수 객체를 만들기 위해 액션 생성자(action creator)들을 사용하고, call 은 함수 호출을 설명하는 순수 객체를 생성한다. redux-saga 미들웨어는 함수 호출과 제너레이터를 resolve 된 응답과 함께 재가동시킨다.
 
 여기서 redux-saga 미들웨어는 함수는 아래의 `sagaMiddleware`를 뜻한다.
-```typescript=
+```typescript
 import rootSaga from './sagas';
 import createSagaMiddleware from 'redux-saga';
 const sagaMiddleware = createSagaMiddleware();
@@ -440,7 +440,7 @@ dispatch 이펙트를 생성하는 함수이다.
 `action`에 `dispatch`에 들어갈 객체를 넣어 호출하면, 미들웨어가 action을 인자로 실제 `dispatch`를 수행한다.
 
 - ex)
-```typescript=
+```typescript
 function* load(action) {
   try {
     const duration = yield call(waitMetadataLoading, action.payload.URL);
@@ -452,7 +452,7 @@ function* load(action) {
 }
 ```
 
-```typescript=
+```typescript
 const loadMetadata = length => ({
   type: LOAD_METADATA,
   payload: { length },
@@ -471,7 +471,7 @@ const error = () => ({ type: ERROR });
 여기서 UI component가 당장 동기적으로 할 수 있는 것은 1번까지다. 나머지는 비동기 로직으로 진행해야 하는데, 이 코드를 component에 작성한다면 가독성이 굉장히 떨어지게 된다. 2, 3번의 작업을 `redux-saga`에게 떠넘겨 보자. ~~3번은 리팩토링 해야돼서 사실상 미구현이다~~
 
 - `client/src/store/originalVideo/sagas.ts`
-``` typescript=
+``` typescript
 import { put, call, takeEvery } from 'redux-saga/effects';
 import video from '@/video/video'; // wrapper class instance
 import { loadMetadata, error } from './actions';
@@ -514,7 +514,7 @@ export default function* watchSetVideo() {
 ```
 
 - `client/src/components/molecules/UploadArea.tsx`
-``` typescript=
+``` typescript
 const UploadArea: React.FC = () => {
   const [visible, setVisible] = useState(false);
 
