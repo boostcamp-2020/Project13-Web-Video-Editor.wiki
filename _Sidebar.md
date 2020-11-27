@@ -43,4 +43,4 @@
 - [Redux계열 라이브러리 활용하기](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Redux-%EA%B3%84%EC%97%B4-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 ### 🏆 Contest
--[LCC](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Loading-%ED%99%94%EB%A9%B4-contest)
+- [LCC](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Loading-%ED%99%94%EB%A9%B4-contest)
