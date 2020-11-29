@@ -2,7 +2,7 @@
 ### 📁 Documents
 - [📈 Product backlog](https://www.notion.so/BACKLOG-4fe946885c8b411bb6cbd4f43a8f3cc2)
 - [📃 API]()
-- [🎬 Demo scenario]()
+- [🎬 Demo scenario](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%EB%8D%B0%EB%AA%A8%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [🌄 화면 명세서](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%99%94%EB%A9%B4-%EB%AA%85%EC%84%B8%EC%84%9C)
 ---
 ### ⚖ Rules
@@ -29,7 +29,6 @@
 <details>
     <summary> 👨‍👦‍👦 피어 세션 </summary>
 
-- [2주차 데모시나리오](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)  
 - [2주차 그룹1](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-1%EC%A3%BC%EC%B0%A8)
 - [2주차 그룹2](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-1%EC%A3%BC%EC%B0%A8---%EA%B7%B8%EB%A3%B92)
 
