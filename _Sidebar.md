@@ -16,7 +16,7 @@
 - [템플릿](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%9A%8C%EA%B3%A0-%EB%B0%8F-%EC%8A%A4%ED%81%AC%EB%9F%BC-template) 
 - [1주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
- 
+- [3주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC) 
 
 </details>
 <details>
