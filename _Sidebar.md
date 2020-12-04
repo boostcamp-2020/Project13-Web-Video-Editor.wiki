@@ -34,7 +34,7 @@
 - [2주차 그룹1](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-1%EC%A3%BC%EC%B0%A8)
 - [2주차 그룹2](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-1%EC%A3%BC%EC%B0%A8---%EA%B7%B8%EB%A3%B92)
 - [3주차 그룹1](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-3%EC%A3%BC%EC%B0%A8)  
-
+- [3주차 그룹2](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-2)
 </details>
 
 ---
