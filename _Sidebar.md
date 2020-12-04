@@ -4,6 +4,7 @@
 - [📃 API]()
 - [🎬 Demo scenario](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%EB%8D%B0%EB%AA%A8%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [🌄 화면 명세서](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%99%94%EB%A9%B4-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [🔥 Workflow](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0)  
 ---
 ### ⚖ Rules
 - [📌 그라운드 룰](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
