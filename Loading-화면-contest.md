@@ -9,7 +9,7 @@
 - 마감기한 : 다다음주 월요일(12/7)
 
 ### 1
-![loading](https://user-images.githubusercontent.com/49153756/101138660-d80f5100-3653-11eb-9d0e-c1d169b305e0.gif)
+
 
 ### 2
 
