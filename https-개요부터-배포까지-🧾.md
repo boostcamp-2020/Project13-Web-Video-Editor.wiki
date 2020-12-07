@@ -114,7 +114,32 @@ server {
 ![https 배포 성공](https://i.imgur.com/RNCAoJZ.png)
 
 그런데, 브라우저에서 https를 따로 입력해주지 않으면 기본적으로 http로 시도하기 때문에 거슬렸다. 따라서, http로 접속을 시도 시 https로 리다이렉트해주는 로직을 추가하였다.
+
+또한, HTTPS 사이트에서 HTTP로 API 요청을 보내면 Chrome에서 경고를 띄우며 중단시키기 때문에 API 요청도 HTTPS 도메인으로 보내도록 하였고, 같은 도메인을 사용하기 위해 `/api` 경로로 오는 요청을 express 서버(`https://boostwave.ga:3000/`) 쪽으로 보내주도록 프록시 설정을 했다. 동영상 파일을 업로드하는 경우 request의 크기가 굉장히 큰데, nginx 기본값이 작아서 `413 Payload too large`가 뜨는 문제도 설정을 통해 해결하였다.
+
 ``` nginx
+server {
+  listen 443;
+
+  ssl    on;
+  ssl_certificate    /etc/ssl/certificate.crt;
+  ssl_certificate_key    /etc/ssl/private.key;
+
+  server_name boostwave.ga;
+
+  location / {
+    root /var/lib/jenkins/workspace/wave/client/dist;
+    index index.html
+    try_files $uri $uri/ /index.html;
+  }
+
+  location /api/ {
+    client_max_body_size 2G;
+    proxy_pass https://boostwave.ga:3000/;
+    proxy_set_header Host $host;
+  }
+}
+
 server {
   listen 80 default_server;
 
