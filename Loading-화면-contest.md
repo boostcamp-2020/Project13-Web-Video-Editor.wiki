@@ -26,4 +26,6 @@
 
 ![3](https://user-images.githubusercontent.com/49153756/101557803-0f3d8380-3a01-11eb-94fa-4e13c98ba6d5.gif)
 
-### 우승자: 민지님!! 🏆
+### 우승자: 민지님!! 🏆  
+
+![image](https://user-images.githubusercontent.com/57527380/101561327-7f033c80-3a08-11eb-88d0-f2e5a530d81a.png)
