@@ -8,6 +8,7 @@
 - 투표는 캠퍼들이
 - 마감기한 : 다다음주 월요일(12/7)
 
+## 후보
 ### J017_권영언
 - 1: 물방울:droplet:이 떨어지고 주위에 파동이 일렁이는 듯한 모습을 연출(했지만 최면:eye:거는 것 같은..)
 
@@ -26,6 +27,17 @@
 
 ![3](https://user-images.githubusercontent.com/49153756/101557803-0f3d8380-3a01-11eb-94fa-4e13c98ba6d5.gif)
 
+## 과정
+slack의 random채널에 캠퍼분들에게 투표를 부탁드렸다.
+![image](https://user-images.githubusercontent.com/57527380/101564269-2f277400-3a0e-11eb-8d94-5ef0185f8ab6.png)
+![image](https://user-images.githubusercontent.com/57527380/101564276-32bafb00-3a0e-11eb-8656-ccc22d2dcc06.png)
+
+## 캠퍼분들의 feedback  
+4번 로딩화면의 움짐익이 좀 더 빨랐으면 좋겠다'라는 의견이 많았다.  
+아래는 수정본입니다.
+![4-1](https://user-images.githubusercontent.com/57527380/101564546-b07f0680-3a0e-11eb-8b01-65e1d020d593.gif)
+
 ### 우승자: 민지님!! 🏆  
 
 ![image](https://user-images.githubusercontent.com/57527380/101561327-7f033c80-3a08-11eb-88d0-f2e5a530d81a.png)
+
