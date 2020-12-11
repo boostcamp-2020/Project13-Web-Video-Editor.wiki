@@ -33,7 +33,7 @@ slack의 random채널에 캠퍼분들에게 투표를 부탁드렸다.
 ![image](https://user-images.githubusercontent.com/57527380/101564276-32bafb00-3a0e-11eb-8656-ccc22d2dcc06.png)
 
 ## 캠퍼분들의 feedback  
-4번 로딩화면의 움짐익이 좀 더 빨랐으면 좋겠다'라는 의견이 많았다.  
+'4번 로딩화면의 움직임이 좀 더 빨랐으면 좋겠다'라는 의견이 많았다.  
 아래는 수정본입니다.
 ![4-1](https://user-images.githubusercontent.com/57527380/101564546-b07f0680-3a0e-11eb-8b01-65e1d020d593.gif)
 
