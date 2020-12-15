@@ -19,6 +19,7 @@
 - [2주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC) 
 - [4주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [5주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 <details>
@@ -28,7 +29,7 @@
 - [2주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [3주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [4주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-- [5주차](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 
 </details>
 <details>
