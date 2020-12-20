@@ -49,6 +49,7 @@
 - [링크모음](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/%EB%A7%81%ED%81%AC%EB%AA%A8%EC%9D%8C)
 - [Web Codecs 문서 변역](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Web-Codecs-%EB%AC%B8%EC%84%9C-%EB%B2%88%EC%97%AD)
 - [WebGL](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/webGL)
+- [webGL추가정리](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/webGL-%EB%A7%88%EC%A7%80%EB%A7%89%EC%A0%95%EB%A6%AC)
 - [Redux계열 라이브러리 활용하기](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Redux-%EA%B3%84%EC%97%B4-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [ObjectStorage](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Object-Storage)
 - [https 개요부터 배포까지](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/https-%EA%B0%9C%EC%9A%94%EB%B6%80%ED%84%B0-%EB%B0%B0%ED%8F%AC%EA%B9%8C%EC%A7%80-%F0%9F%A7%BE)
