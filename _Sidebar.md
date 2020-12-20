@@ -54,7 +54,7 @@
 - [ObjectStorage](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Object-Storage)
 - [https 개요부터 배포까지](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/https-%EA%B0%9C%EC%9A%94%EB%B6%80%ED%84%B0-%EB%B0%B0%ED%8F%AC%EA%B9%8C%EC%A7%80-%F0%9F%A7%BE)
 - [Web Assembly](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Web-Assembly)
-- [WebCodecs]()
+- [WebCodecs](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/WebCodecs)
 
 ### 🏆 Contest
 - [LCC](https://github.com/boostcamp-2020/Project13-Web-Video-Editor/wiki/Loading-%ED%99%94%EB%A9%B4-contest)
