@@ -20,7 +20,7 @@ Step2. 사용(Javascript SDK)
 npm i --save aws-sdk
 ```
 update 로직
-```javascript=
+```javascript
 // AWS 설정
 const endpoint = new AWS.Endpoint('https://kr.object.ncloudstorage.com');
 const region = process.env.REGION;
